@@ -1,0 +1,39 @@
+[gd_scene load_steps=4 format=3 uid="uid://72dbnejc4m6e"]
+
+[ext_resource type="Texture2D" uid="uid://bywvs3ghvrkm6" path="res://AnjoinAngelina/images/Visual/select_bg/Bg_skin.png" id="1_c1kk0"]
+[ext_resource type="Texture2D" uid="uid://8k7cmn0sylg3" path="res://AnjoinAngelina/images/Visual/select_bg/立绘_安洁莉娜_1.png" id="2_jj7ng"]
+[ext_resource type="AudioStream" uid="uid://bfil21ft3ykw8" path="res://AnjoinAngelina/images/Visual/select_bg/部署1.wav" id="3_jj7ng"]
+
+[node name="AnjoinAngelinaCharacterSelectBg" type="Control"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -960.0
+offset_top = -540.0
+offset_right = 1600.0
+offset_bottom = 660.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(1280, 600)
+
+[node name="Control" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BgSkin" type="Sprite2D" parent="Control"]
+position = Vector2(964.3334, 541.75)
+scale = Vector2(1.8689237, 1.8689237)
+texture = ExtResource("1_c1kk0")
+
+[node name="立绘安洁莉娜1" type="Sprite2D" parent="Control"]
+position = Vector2(1539.9999, 621)
+scale = Vector2(1.1904297, 1.1904297)
+texture = ExtResource("2_jj7ng")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="Control"]
+stream = ExtResource("3_jj7ng")
+autoplay = true

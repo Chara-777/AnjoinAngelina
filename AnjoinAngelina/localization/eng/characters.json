@@ -1,0 +1,21 @@
+{
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.aromaPrinciple": "[sine][blue]A clean template is ready for a new run.[/blue][/sine]",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.banter.alive.endTurnPing": "Turn complete.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.banter.dead.endTurnPing": "I am out for now.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.cardsModifierDescription": "Template Character cards can now appear in rewards and shops.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.cardsModifierTitle": "Template Cards",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.defeatMessage": "The template still needs a little tuning.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.description": "A sample character used to verify the RitsuLib template project.\nReplace this text with your own character concept after copying the template.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.eventDeathPrevention": "Template Character keeps going.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.flavor": "A clean template waiting to become a new adventure.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.goldMonologue": "This gold is enough to start testing.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.possessiveAdjective": "their",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.pronounObject": "them",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.pronounPossessive": "theirs",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.pronounSubject": "they",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.selectMessage": "Template Character is ready.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.title": "Template Character",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.titleObject": "Template Character",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.unlockText": "Complete a run as [pink]{Prerequisite}[/pink] to unlock this character.",
+  "ANJOIN_ANGELINA_CHARACTER_ANJOIN_ANGELINA_CHARACTER.victoryMessage": "Template verification complete."
+}

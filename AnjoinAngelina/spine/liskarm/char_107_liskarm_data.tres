@@ -1,0 +1,9 @@
+[gd_resource type="SpineSkeletonDataResource" load_steps=3 format=3 uid="uid://bdkpl6dvy2wor"]
+
+[ext_resource type="SpineAtlasResource" uid="uid://ch0hcp37sd8cl" path="res://AnjoinAngelina/spine/liskarm/char_107_liskarm.atlas" id="1_atlas"]
+[ext_resource type="SpineSkeletonFileResource" uid="uid://xs6e0i0ihj4m" path="res://AnjoinAngelina/spine/liskarm/char_107_liskarm.skel" id="2_skel"]
+
+[resource]
+default_mix = 0.2
+atlas_res = ExtResource("1_atlas")
+skeleton_file_res = ExtResource("2_skel")

@@ -1,0 +1,9 @@
+[gd_resource type="SpineSkeletonDataResource" load_steps=3 format=3]
+
+[ext_resource type="SpineAtlasResource" path="res://AnjoinAngelina/spine/texas/texas.atlas" id="1_atlas"]
+[ext_resource type="SpineSkeletonFileResource" path="res://AnjoinAngelina/spine/texas/texas.skel" id="2_skel"]
+
+[resource]
+default_mix = 0.2
+atlas_res = ExtResource("1_atlas")
+skeleton_file_res = ExtResource("2_skel")

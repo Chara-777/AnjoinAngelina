@@ -1,0 +1,9 @@
+{
+    "ANJOIN_ANGELINA_CARDPILE_CLUE.title": "线索",
+    "ANJOIN_ANGELINA_CARDPILE_CLUE.description": "安洁莉娜找到的线索",
+    "ANJOIN_ANGELINA_CARDPILE_CLUE.empty": "还没有发现线索去找找吧",
+    "ANJOIN_ANGELINA_SECONDARY_RESOURCE_LIME.title": "技力",
+    "ANJOIN_ANGELINA_SECONDARY_RESOURCE_LIME.description": "卡牌的额外费用；每个玩家回合开始时获得3点",
+    "ANJOIN_ANGELINA_SECONDARY_RESOURCE_SKILL.title": "技力",
+    "ANJOIN_ANGELINA_SECONDARY_RESOURCE_SKILL.description": "卡牌的额外费用；每个玩家回合开始时获得3点"
+}

@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://AnjoinAngelinaCode/Characters/BlackSteelAllySpineVisuals.cs" id="1_script"]
+[ext_resource type="SpineSkeletonDataResource" path="res://AnjoinAngelina/spine/liskarm/char_107_liskarm_data.tres" id="2_data"]
+
+[node name="BlackSteelAllySpineVisuals" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="Visuals" type="SpineSprite" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, 0)
+scale = Vector2(0.6, 0.6)
+skeleton_data_res = ExtResource("2_data")
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -155.0
+offset_top = -340.0
+offset_right = 155.0
+offset_bottom = 10.0
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -350)
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -155)

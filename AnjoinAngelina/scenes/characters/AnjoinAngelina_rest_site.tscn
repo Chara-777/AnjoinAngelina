@@ -1,0 +1,300 @@
+[gd_scene load_steps=63 format=3 uid="uid://duqskjfusy0dw"]
+
+[ext_resource type="Texture2D" uid="uid://dlii1y3eeeddi" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f0.png" id="1_8hgge"]
+[ext_resource type="Texture2D" uid="uid://dfa6t48j1q86o" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f1.png" id="2_nv63j"]
+[ext_resource type="Texture2D" uid="uid://dotix4bglaxcn" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f2.png" id="3_3isw4"]
+[ext_resource type="Texture2D" uid="uid://bvkyc13ophvvw" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f3.png" id="4_bsdna"]
+[ext_resource type="Texture2D" uid="uid://d0j1lwcnwjbdp" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f4.png" id="5_q0lwa"]
+[ext_resource type="Texture2D" uid="uid://s6qvknlabct" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f5.png" id="6_4aweu"]
+[ext_resource type="Texture2D" uid="uid://di4nmkmhqkvxr" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f6.png" id="7_0tt5b"]
+[ext_resource type="Texture2D" uid="uid://bk0hqxuyndkph" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f7.png" id="8_im4xn"]
+[ext_resource type="Texture2D" uid="uid://blp6uhxoxxe2g" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f8.png" id="9_4t8rf"]
+[ext_resource type="Texture2D" uid="uid://n1nwkmpeklna" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f9.png" id="10_caiqy"]
+[ext_resource type="Texture2D" uid="uid://c3tmi13tj0a1b" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f10.png" id="11_kk3wx"]
+[ext_resource type="Texture2D" uid="uid://df4mg2sy6fcuo" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f11.png" id="12_m8p06"]
+[ext_resource type="Texture2D" uid="uid://bqoo0vm20hwcy" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f12.png" id="13_7ah2d"]
+[ext_resource type="Texture2D" uid="uid://k21tjkgyrg76" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f13.png" id="14_bxhv5"]
+[ext_resource type="Texture2D" uid="uid://cj5yxelk3nf7g" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f14.png" id="15_6sc5u"]
+[ext_resource type="Texture2D" uid="uid://f6eehe4j1jeu" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f15.png" id="16_mcv07"]
+[ext_resource type="Texture2D" uid="uid://b41yg11khm246" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f16.png" id="17_cb2h6"]
+[ext_resource type="Texture2D" uid="uid://cnmvjgwuqi2pk" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f17.png" id="18_6svkb"]
+[ext_resource type="Texture2D" uid="uid://cpgdm6fgf8yyc" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f18.png" id="19_frxf8"]
+[ext_resource type="Texture2D" uid="uid://cwc7o20ihhjfe" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f19.png" id="20_i1sus"]
+[ext_resource type="Texture2D" uid="uid://8vp6h66df2mo" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f20.png" id="21_j3bif"]
+[ext_resource type="Texture2D" uid="uid://bnadtq8wahj15" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f21.png" id="22_fxlx7"]
+[ext_resource type="Texture2D" uid="uid://bsh048qfqfpy3" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f22.png" id="23_oxx5t"]
+[ext_resource type="Texture2D" uid="uid://danxb6s3hbh1d" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f23.png" id="24_m06rj"]
+[ext_resource type="Texture2D" uid="uid://fiinlnm58223" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f24.png" id="25_sb2w5"]
+[ext_resource type="Texture2D" uid="uid://6ljmm78lv8a5" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f25.png" id="26_s7yo3"]
+[ext_resource type="Texture2D" uid="uid://ccsjrjkhoat80" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f26.png" id="27_db8mj"]
+[ext_resource type="Texture2D" uid="uid://bn2cchjc80ax5" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f27.png" id="28_bg6l4"]
+[ext_resource type="Texture2D" uid="uid://bvmsbfyfeleld" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f28.png" id="29_emnlf"]
+[ext_resource type="Texture2D" uid="uid://dknc6jnne0toy" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f29.png" id="30_0xxvk"]
+[ext_resource type="Texture2D" uid="uid://crf20qtp5wp04" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f30.png" id="31_hi18q"]
+[ext_resource type="Texture2D" uid="uid://cq7hve5itvhmf" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f31.png" id="32_0xegs"]
+[ext_resource type="Texture2D" uid="uid://cr60x6nqycfid" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f32.png" id="33_dv6y2"]
+[ext_resource type="Texture2D" uid="uid://jo637mliweyv" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f33.png" id="34_eydhm"]
+[ext_resource type="Texture2D" uid="uid://b6en4gbf77g02" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f34.png" id="35_kkb5j"]
+[ext_resource type="Texture2D" uid="uid://b3vv2kit6fphq" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f35.png" id="36_2p4h7"]
+[ext_resource type="Texture2D" uid="uid://ch06u0788lsi5" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f36.png" id="37_vfhiv"]
+[ext_resource type="Texture2D" uid="uid://63pwbayhq2rw" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f37.png" id="38_7p5ka"]
+[ext_resource type="Texture2D" uid="uid://chu2krftxubaf" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f38.png" id="39_1hr8f"]
+[ext_resource type="Texture2D" uid="uid://dljugx17e33q6" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f39.png" id="40_3hbcn"]
+[ext_resource type="Texture2D" uid="uid://78n037iiisit" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f40.png" id="41_bvh5h"]
+[ext_resource type="Texture2D" uid="uid://bjqr8pak055ab" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f41.png" id="42_fwop7"]
+[ext_resource type="Texture2D" uid="uid://bi8nnd55qbx1o" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f42.png" id="43_t8hqs"]
+[ext_resource type="Texture2D" uid="uid://2pw5jlvsf0kq" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f43.png" id="44_hhowm"]
+[ext_resource type="Texture2D" uid="uid://dfqp8okycraka" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f44.png" id="45_okylo"]
+[ext_resource type="Texture2D" uid="uid://dnmsktashsocw" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f45.png" id="46_h7xry"]
+[ext_resource type="Texture2D" uid="uid://dmu350uvpoqnu" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f46.png" id="47_q34hg"]
+[ext_resource type="Texture2D" uid="uid://esel3lt4t67y" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f47.png" id="48_c5kuh"]
+[ext_resource type="Texture2D" uid="uid://c5egbtr1bacgo" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f48.png" id="49_cegkk"]
+[ext_resource type="Texture2D" uid="uid://cul0gpqmwjw7t" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f49.png" id="50_mdw3c"]
+[ext_resource type="Texture2D" uid="uid://12q0s307fkec" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f50.png" id="51_cobo5"]
+[ext_resource type="Texture2D" uid="uid://cdq8tiywbkrga" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f51.png" id="52_mhlo0"]
+[ext_resource type="Texture2D" uid="uid://2sns6fec1cm0" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f52.png" id="53_13qus"]
+[ext_resource type="Texture2D" uid="uid://csxkgmoau8jxx" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f53.png" id="54_ju71e"]
+[ext_resource type="Texture2D" uid="uid://bv0wivwh8afq0" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f54.png" id="55_byt76"]
+[ext_resource type="Texture2D" uid="uid://c62l7qegadrmh" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f55.png" id="56_fline"]
+[ext_resource type="Texture2D" uid="uid://d0av3x0i8hklg" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f56.png" id="57_1tbyl"]
+[ext_resource type="Texture2D" uid="uid://2enypy8l163n" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f57.png" id="58_l6kmq"]
+[ext_resource type="Texture2D" uid="uid://cs8p582lpen1g" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f58.png" id="59_k48j3"]
+[ext_resource type="Texture2D" uid="uid://cxe00fyhyaavn" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f59.png" id="60_j0ubl"]
+[ext_resource type="Texture2D" uid="uid://ma227pirqfqv" path="res://AnjoinAngelina/images/Visual/Idle/安洁莉娜-默认-正面-Idle-f60.png" id="61_nn1ty"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3euys"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8hgge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_nv63j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3isw4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_bsdna")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_q0lwa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_4aweu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0tt5b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_im4xn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4t8rf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_caiqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kk3wx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_m8p06")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7ah2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bxhv5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_6sc5u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_mcv07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_cb2h6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_6svkb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_frxf8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_i1sus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_j3bif")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_fxlx7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_oxx5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_m06rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_sb2w5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_s7yo3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_db8mj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_bg6l4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_emnlf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_0xxvk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_hi18q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_0xegs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_dv6y2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_eydhm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_kkb5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_2p4h7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_vfhiv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_7p5ka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_1hr8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_3hbcn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_bvh5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_fwop7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_t8hqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_hhowm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_okylo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_h7xry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_q34hg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_c5kuh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_cegkk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_mdw3c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_cobo5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_mhlo0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_13qus")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_ju71e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_byt76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_fline")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_1tbyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_l6kmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_k48j3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_j0ubl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_nn1ty")
+}],
+"loop": true,
+"name": &"default",
+"speed": 40.0
+}]
+
+[node name="AnjoinAngelinaCharacterRestSite" type="Node2D"]
+
+[node name="Visuals" type="AnimatedSprite2D" parent="."]
+position = Vector2(80.000015, -237)
+scale = Vector2(1.4022499, 1.4022499)
+sprite_frames = SubResource("SpriteFrames_3euys")
+autoplay = "default"
+
+[node name="ControlRoot" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 3
+anchors_preset = 0
+
+[node name="SelectionReticle" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -153.0
+offset_top = -350.0
+offset_right = 267.0
+offset_bottom = 320.0
+
+[node name="Hitbox" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -155.0
+offset_top = -165.0
+offset_right = 154.0
+offset_bottom = 166.0
+
+[node name="ThoughtBubbleRight" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 121.0
+offset_top = -125.0
+offset_right = 121.0
+offset_bottom = -125.0
+
+[node name="ThoughtBubbleLeft" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -113.0
+offset_top = -95.0
+offset_right = -113.0
+offset_bottom = -95.0

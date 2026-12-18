@@ -1,0 +1,9 @@
+{
+  "ANJOIN_ANGELINA_CARD_ANJOIN_ANGELINA_STRIKE.title": "Template Strike",
+  "ANJOIN_ANGELINA_CARD_ANJOIN_ANGELINA_STRIKE.description": "Deal {Damage:diff()} damage.",
+  "ANJOIN_ANGELINA_CARD_ANJOIN_ANGELINA_STRIKE.smartDescription": "Deal {Damage:diff()} damage.",
+  "ANJOIN_ANGELINA_CARD_ANJOIN_ANGELINA_DEFEND.title": "Template Defend",
+  "ANJOIN_ANGELINA_CARD_ANJOIN_ANGELINA_DEFEND.description": "Gain {Block:diff()} Block.",
+  "ANJOIN_ANGELINA_CARD_ANJOIN_ANGELINA_DEFEND.smartDescription": "Gain {Block:diff()} Block.",
+  "ANJOIN_ANGELINA_CLUE_REWARD": "Angelia seems to have found something."
+}
